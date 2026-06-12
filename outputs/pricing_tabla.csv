@@ -1,0 +1,11 @@
+visita_nro,segmento,precio_regular,descuento_pct,precio_smart,ahorro_cop
+1,Otros segmentos,4700,10%,4200,500
+1,Joven (19-25),4700,15%,4000,700
+2,Otros segmentos,4700,8%,4300,400
+2,Joven (19-25),4700,13%,4100,600
+3,Otros segmentos,4700,15%,4000,700
+3,Joven (19-25),4700,20%,3800,900
+4,Otros segmentos,4700,20%,3800,900
+4,Joven (19-25),4700,25%,3500,1200
+4+,Otros segmentos,4700,20%,3800,900
+4+,Joven (19-25),4700,25%,3500,1200

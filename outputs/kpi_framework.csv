@@ -1,0 +1,11 @@
+categoria,kpi,definicion,baseline,meta,frecuencia,relevancia
+Retención,Tasa de Retención Interanual,% usuarios activos en año N que regresan en año N+1,9.1%,15%,Mensual,Indicador central: mide si el negocio retiene base de usuarios.
+Retención,Tasa de Recurrencia (≥3 visitas),% usuarios con 3 o más visitas en el año en curso,7.1%,15%,Mensual,Valida la efectividad del smart pricing en alcanzar el umbral clave.
+Frecuencia,Visitas Promedio por Usuario/Año,Total visitas / usuarios únicos activos en el período,1.4,2.0,Mensual,Mide el progreso hacia la recurrencia como comportamiento habitual.
+Frecuencia,Tasa de Conversión 2→3 Visitas,% usuarios con exactamente 2 visitas que llegan a la 3ª en 60 días,N/A,20%,Semanal,"KPI crítico: es el segmento puente de 56,899 usuarios accionables."
+Valor,ARPU (Ingreso Promedio/Usuario),Ingresos totales / usuarios activos únicos en el período,"$5,342",+10%,Mensual,Mide si el smart pricing genera valor neto positivo o erosiona ingresos.
+Valor,LTV proyectado por segmento,ARPU × frecuencia esperada × horizonte (12 meses),N/A,+20%,Trimestral,Permite priorizar inversión de marketing por valor de largo plazo.
+Adquisición,Nuevos Usuarios por Mes,Usuarios con primera visita en el mes en curso,"~6,808",+15%,Mensual,Controla si las acciones de atracción están generando nuevos flujos.
+Adquisición,CAC por Segmento y Canal,Inversión en marketing / nuevos usuarios adquiridos por canal,N/A,<$15K,Por campaña,Permite optimizar presupuesto de medios por eficiencia de canal.
+Reactivación,Tasa de Reactivación,% usuarios 'En Riesgo' que regresan tras campaña de reactivación,N/A,10%,Por campaña,Mide el retorno de inversión en la base histórica de usuarios perdidos.
+Satisfacción,NPS por Parque,Net Promoter Score medido post-visita por sede,N/A,>50,Trimestral,La satisfacción precede a la recurrencia; un NPS bajo predice churn.
